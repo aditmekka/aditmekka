@@ -16,7 +16,7 @@ R&D Staff at [Monsterchip Indonesia](https://monsterchip.co.id)
 
 ## About
 
-I'm an electronics engineering student and R&D staff member at Monsterchip Indonesia, working across embedded firmware and hardware development.
+I'm an electronics engineering graduate from a vocational high school and an R&D staff member at Monsterchip Indonesia, working across embedded firmware and hardware development.
 
 My work and personal projects span microcontroller firmware, circuit design, PCB development, prototyping, and product-oriented experimentation. I enjoy working across the full process, from writing low-level code to designing, assembling, and testing the hardware.
 
